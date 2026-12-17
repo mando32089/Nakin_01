@@ -1,0 +1,6 @@
+{
+  "name": "AetherEQ Studio",
+  "description": "Precision Web Audio DSP Equalizer Workbench paired with a full Clean-Architecture Android Studio (Kotlin, Jetpack Compose, C++ JNI) System-Wide Equalizer codebase and OPPO/ColorOS 15 compatibility suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

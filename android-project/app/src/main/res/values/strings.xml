@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AetherEQ</string>
+    <string name="service_notification_title">AetherEQ Audio Engine</string>
+    <string name="service_notification_channel">Audio Processing Service</string>
+</resources>

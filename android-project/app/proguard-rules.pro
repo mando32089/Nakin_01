@@ -1,0 +1,2 @@
+-keep class com.aethereq.app.dsp.NativeDspEngine { *; }
+-keep class com.aethereq.app.domain.model.** { *; }
